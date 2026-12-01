@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eee5">
+  <meta name="description" content="A quiet, searchable tarot reference library with card keywords, light and shadow meanings, and fortune-telling notes.">
+  <title>The Tarot Index — A card-by-card reference</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="The Tarot Index home">
+      <span class="wordmark-symbol">✳</span>
+      <span>THE TAROT INDEX</span>
+    </a>
+    <span class="header-note">A field guide to the cards</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">A PERSONAL REFERENCE LIBRARY · 78 CARDS</p>
+      <h1>Read the cards.<br><em>Find the thread.</em></h1>
+      <p class="intro-copy">A place to explore each card’s language — its possibilities, its cautions, and the questions it leaves behind.</p>
+      <div class="intro-rule"><span>✳</span></div>
+    </section>
+
+    <section class="toolbar" aria-label="Find a tarot card">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search cards, keywords or meanings…" autocomplete="off" aria-label="Search cards, keywords or meanings">
+        <kbd>/</kbd>
+      </div>
+      <div class="filter-row">
+        <label class="filter-label" for="suit-filter">Explore</label>
+        <select id="suit-filter" aria-label="Filter by suit">
+          <option value="all">All cards</option>
+          <option value="major">Major Arcana</option>
+          <option value="wands">Wands</option>
+          <option value="cups">Cups</option>
+          <option value="swords">Swords</option>
+          <option value="coins">Coins</option>
+        </select>
+        <button class="random-button" id="random-card" type="button"><span>✧</span> Draw a card</button>
+      </div>
+    </section>
+
+    <section class="library-layout">
+      <aside class="card-index">
+        <div class="index-heading">
+          <span class="eyebrow">THE DECK</span>
+          <span id="result-count" class="result-count">78 cards</span>
+        </div>
+        <div id="card-list" class="card-list" aria-label="Tarot cards"></div>
+        <p id="empty-state" class="empty-state" hidden>No cards found. Try another search.</p>
+      </aside>
+
+      <article id="detail" class="detail-panel" aria-live="polite">
+        <div class="welcome-state">
+          <div class="welcome-star">✳</div>
+          <p class="eyebrow">YOUR READING ROOM</p>
+          <h2>Choose a card<br><em>to begin.</em></h2>
+          <p>Select any card from the index, or let the deck choose one for you.</p>
+          <button class="text-button" id="welcome-random" type="button">Draw a card <span>↗</span></button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>THE TAROT INDEX</span>
+    <span>Read reflectively. Let meaning meet experience.</span>
+    <a href="https://www.madebymark.com/a-guide-to-tarot-card-meanings/" target="_blank" rel="noopener noreferrer">Interpretation source ↗</a>
+  </footer>
+</body>
+</html>
